@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary color (Brown)60% -->
+    <color name="primaryBrown">#B5A38F</color>
+
+    <!-- Secondary color (Green)30% -->
+    <color name="secondaryGreen">#264436</color>
+
+    <!-- Accent color (White)10% -->
+    <color name="accentWhite">#FFFFFFFF</color>
+
+
+    <color name="black">#FF000000</color>
+    <color name="gray">#B5A38F</color>
+    <color name="strongRed">#CC1919</color>
+    <color name="onSurface">#050505</color>
+    <color name="cyan_blue">#175D7A</color>
+    <color name="golden">#835900</color>
+    <color name="Crom_green">#635A00</color>
+</resources>
